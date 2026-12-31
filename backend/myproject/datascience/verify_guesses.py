@@ -24,8 +24,8 @@ def verify_guesses(guess):
         elif max_correct_guesses == 6:
             type_of_prize = "Sena"
         past_result = past_results[max_correct_guesses_index]
-        game_number = game_number[max_correct_guesses_index-1]
-        date = data[max_correct_guesses_index-1]
+        game_number = game_number[max_correct_guesses_index]
+        date = data[max_correct_guesses_index] or "não disponível"
     else:
         type_of_prize = "Você não ganhou nenhum prêmio."
         past_result = None
